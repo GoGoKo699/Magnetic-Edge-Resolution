@@ -1,0 +1,14 @@
+# Resolving two magnetic edges
+
+How many probes must scan together to distinguish two close edges from one broader edge?
+
+One more than the number of common polynomial noise modes is enough to change the separation law. With only a shared offset, one spin resolves a gap of order **T⁻¹ᐟ⁸** in time T. Two simultaneous spins achieve **T⁻¹ᐟ⁴** when independent dephasing is absent.
+
+- For the physical setup, resource constraints and exact guarantee, read science/model.md before quoting a bound.
+- For the argument and construction, read science/result.md. The route through its main steps is in science/README.md.
+- For the immediate interpretation, begin with README.md. A broad single profile can match the leading width change from a split edge. A contrast of four spatial harmonics exposes the fourth-order residual. A protected spatial difference makes it possible to measure that residual coherently. With too few simultaneous probes, a drift of the noisy field can imitate the split even under adaptive scanning.
+- For background and the line of reasoning, follow learning/README.md and learning/milestones.md.
+- For inherited ingredients and distinct claims, use references/README.md.
+- To reproduce the finite examples, consult verification/README.md and run verification/verify.py with Python and NumPy.
+
+The guarantee assumes a known four-harmonic transfer window, Gaussian edge profiles with unknown width, unknown sensor height, classical positions, noiseless ancillas and arbitrarily fast recovery. Independent dephasing restores an eighth-root asymptote at fixed nonzero rate.
