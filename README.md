@@ -6,6 +6,10 @@ One more than the number of common polynomial noise modes is enough to change th
 
 [Science](science/README.md) · [Model and result](science/model.md) · [Proof](science/result.md) · [Study guide](learning/README.md)
 
+## [Three spins or four under shared noise](science/edge-cadence.md)
+
+Under shared Brownian offset and slope noise, three spins need order T² cells for T^(−1/4) resolution. A fourth spin reaches this scale with the allowed linear cell budget. The [joint analysis](science/edge-cadence.md) connects this model with [Finite-Cadence-Quantum-Metrology](https://github.com/GoGoKo699/Finite-Cadence-Quantum-Metrology).
+
 ## How the result works
 
 A broad single profile can match the leading width change from a split edge. A contrast of four spatial harmonics exposes the fourth-order residual. A protected spatial difference makes it possible to measure that residual coherently. With too few simultaneous probes, a drift of the noisy field can imitate the split even under adaptive scanning.
