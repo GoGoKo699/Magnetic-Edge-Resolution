@@ -43,3 +43,7 @@ Read in order. Each target identifies the step that makes the next question poss
 | M28 | What sets the last interrogation time? | Balance the available time with the private-noise coherence time. | M27 | [Keeping phase unwrapping within the budget](../science/result.md#keeping-phase-unwrapping-within-the-budget) |
 | M29 | How can the geometry be checked? | Calculate the Fourier contrast and test polynomial cancellation on finite grids. | M28 | [Test](../verification/README.md) |
 | M30 | What controls the final exponent? | Combine the fourth-order residual with both achievable field scales and the three converse bounds. | M13, M19, M28 | [Model](../science/model.md) |
+
+## Applying the final milestone to [three spins or four under shared noise](../science/edge-cadence.md)
+
+Use John Watrous, [*The Theory of Quantum Information*, chapter 3](https://cs.uwaterloo.ca/~watrous/TQI/TQI.3.pdf) (Cambridge, 2018) for the operational meaning of trace distance and fidelity. Apply the protected four-site contrast to harmonics one through four and check that none vanishes. Compare your calculation with the [finite check](../verification/check_edge_cadence.py).
